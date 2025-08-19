@@ -12,7 +12,7 @@ import os
 model = tf.keras.models.load_model("best_model.h5")
 
 # Set image path (change this to your own image)
-img_path = "testcase2.jpg"  # use an actual image of a diseased/healthy leaf
+img_path = "testcase0.jpg"  # use an actual image of a diseased/healthy leaf
 
 # Load and preprocess the image
 img = image.load_img(img_path, target_size=(256, 256))  # same size used in training
